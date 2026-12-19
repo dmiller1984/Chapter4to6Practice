@@ -1,0 +1,6 @@
+# Visual Studio build output and settings
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
